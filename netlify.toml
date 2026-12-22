@@ -8,9 +8,9 @@
   [headers.values]
     Cache-Control = "public, max-age=86400"
 
-# Acceso de clientes y equipo a MAECA Proyectos. Al pasar a produccion, cambiar solo "to".
+# Acceso de clientes y equipo a MAECA Proyectos. Lleva a la app real.
 [[redirects]]
   from = "/acceso"
-  to = "https://maeca-app-pruebas.web.app/"
+  to = "https://maeca-app-produccion.web.app/"
   status = 302
   force = true
