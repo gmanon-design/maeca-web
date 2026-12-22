@@ -1,0 +1,11 @@
+# Sitio web de MAECA
+
+Página estática: no necesita compilación. Netlify publica la rama principal.
+
+- `index.html`: textos y proyectos
+- `estilos.css`: colores, letras y diseño
+- `sitio.js`: envío del formulario
+- `privacidad.html`: política de privacidad
+- `img/`: fotos y logo
+
+El formulario usa Netlify Forms. Hay que activar la detección de formularios en Netlify y volver a publicar.
