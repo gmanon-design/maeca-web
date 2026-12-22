@@ -18,6 +18,12 @@ sed -i 's/Hanken+Grotesk:wght@400;500;600/Nunito+Sans:wght@400;600;700;800/' ./*
 python3 - "$K/one.css" <<'P'
 import sys
 s=open('estilo.css',encoding='utf8').read().split('/* === Capa MAECA ONE')[0].rstrip()
+t=s.split('/* Acceso con el sistema visual de MAECA ONE')
+if len(t)>1:
+    import os
+    base=open(os.path.expanduser('~/respaldo-estilo-173408/estilo.css'),encoding='utf8').read().rstrip()
+    assert t[0].rstrip()==base, 'La base cambio: no se toca'
+    s=base
 open('estilo.css','w',encoding='utf8').write(s+'\n\n'+open(sys.argv[1],encoding='utf8').read())
 P
 diff -rq "$B" . || true
