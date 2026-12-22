@@ -9,3 +9,5 @@ Página estática: no necesita compilación. Netlify publica la rama principal.
 - `img/`: fotos y logo
 
 El formulario usa Netlify Forms. Hay que activar la detección de formularios en Netlify y volver a publicar.
+
+Este repositorio es público: no guardar aquí contraseñas, contratos ni datos de clientes.
