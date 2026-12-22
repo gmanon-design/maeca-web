@@ -1,118 +1,113 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8">
 <title>MAECA arquitectura y proyectos</title>
-<meta name="claude:search" content="Sitio web corporativo de MAECA, firma de arquitectura, interiorismo y gestión de proyectos en Punta Cana. Muestra proyectos hoteleros y residenciales con foto, alcance y valor, cuatro líneas de servicio y un formulario de contacto. Tonos marfil y verde profundo con fotografía tropical.">
+<meta name="claude:search" content="Sitio web corporativo de MAECA, firma de arquitectura, interiorismo y gestión de proyectos en Punta Cana. Muestra proyectos hoteleros y residenciales con foto, alcance y valor, cuatro líneas de servicio y un formulario de contacto. Diseño corporativo en blanco y verde profundo.">
 <meta name="description" content="Arquitectura, interiorismo y gestión de proyectos hoteleros y residenciales en Punta Cana y el Caribe.">
 <meta property="og:title" content="MAECA | Arquitectura y proyectos"><meta property="og:image" content="https://maeca.do/img/wyndham.jpg">
 <link rel="icon" href="img/logo-oscuro.png">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Hanken+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="estilos.css"></head><body>
 <header class="b"><a href="#inicio"><img src="img/logo-oscuro.png" alt="MAECA, inicio" width="642" height="113"></a>
-<nav aria-label="Principal"><a href="#proyectos">Proyectos</a><a href="#servicios">Servicios</a><a href="#firma">La firma</a><a class="cta" href="#contacto">Contacto</a></nav></header>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menú</button>
+<nav id="nav" aria-label="Principal"><a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a><a href="#firma">Nosotros</a><a class="cta" href="#contacto">Contacto</a></nav></header>
 <main>
-<section class="hero" id="inicio"><div class="b"><h1>Proyectos que dejan huella.</h1>
-<p>Arquitectura, interiorismo y gestión de proyectos hoteleros y residenciales en Punta Cana y el Caribe. Diseño, coordinación y ejecución que se convierten en resultados reales.</p>
-<p class="acc"><a class="btn" href="#proyectos">Ver proyectos</a><a class="lnk" href="#contacto">Hablemos de tu proyecto</a></p></div></section>
-<section class="b" id="proyectos"><h2>Portafolio</h2><p class="intro">Hotelería y residencial en República Dominicana y el Caribe. Cada proyecto indica el alcance de MAECA.</p>
+<section class="hero" id="inicio"><img src="img/sandals.jpg" alt="Vista aérea de Sandals Buccament Bay frente al mar" width="1409" height="840">
+<div class="b"><h1>Proyectos hoteleros y residenciales, del diseño a la entrega.</h1>
+<p>Arquitectura, interiorismo y gestión de proyectos en Punta Cana y el Caribe.</p>
+<p class="acc"><a class="btn" href="#proyectos">Ver proyectos</a><a class="btn claro" href="#contacto">Hablemos de tu proyecto</a></p></div>
+<p class="pie">Sandals Buccament Bay, San Vicente</p></section>
+<section class="b cifras" aria-label="MAECA en cifras"><dl>
+<div><dt>proyectos y clientes en portafolio</dt><dd>12</dd></div>
+<div><dt>proyectos bajo gerencia de operaciones, 2021 a 2023</dt><dd>14</dd></div>
+<div><dt>líneas de servicio</dt><dd>4</dd></div>
+<div><dt>países: República Dominicana y San Vicente</dt><dd>2</dd></div></dl></section>
+<section class="b" id="servicios"><h2>Servicios</h2>
+<div class="serv"><article><h3>Arquitectura y diseño</h3><p>Anteproyectos, diseño conceptual, optimización de espacios e integración con ingenierías.</p><p class="linea">Línea Basic</p></article>
+<article><h3>Interiorismo, desarrollo y procura</h3><p>Interiores, factibilidad, estándares de marca, compras y logística de entregas.</p><p class="linea">Línea Xpert</p></article>
+<article><h3>Gestión de proyectos y obra</h3><p>Cronogramas, contratistas, supervisión, costos, cubicaciones y reportes ejecutivos.</p><p class="linea">Línea Pro</p></article>
+<article><h3>Personal técnico</h3><p>Búsqueda, evaluación y preselección de profesionales para tu proyecto.</p><p class="linea">Línea HR Tech</p></article></div></section>
+<section class="b suave" id="proyectos"><div class="cab"><h2>Proyectos</h2>
+<div class="filtros" role="group" aria-label="Filtrar proyectos"><button type="button" data-f="todos" aria-pressed="true">Todos</button><button type="button" data-f="hotelero" aria-pressed="false">Hoteleros</button><button type="button" data-f="residencial" aria-pressed="false">Residenciales</button></div></div>
 <div class="grid">
-<article id="wyndham">
+<article id="wyndham" data-tipo="hotelero">
 <img src="img/wyndham.jpg" alt="Lobby de Wyndham Alltra Uvero Alto con cubierta de madera y vegetación" width="1409" height="840" loading="lazy">
 <h3>Wyndham Alltra Uvero Alto</h3>
-<p class="rol">Remodelación integral · Uvero Alto</p>
-<p>Lideramos el diseño, la coordinación y la supervisión de una intervención integral orientada a renovar la experiencia del resort y fortalecer su operación.</p>
-<dl><dt>Alcance</dt><dd>Habitaciones, áreas comunes, circulaciones, materiales, iluminación y paisajismo.</dd><dt>Valor</dt><dd>Una renovación coherente con la identidad de la marca y las necesidades operativas del hotel.</dd></dl>
+<p>Remodelación integral</p><p class="lugar">Uvero Alto</p>
+<details><summary>Alcance</summary><p>Habitaciones, áreas comunes, circulaciones, materiales, iluminación y paisajismo.</p></details>
 </article>
-<article id="zoetry">
-<img src="img/zoetry.jpg" alt="Habitación de Zoëtry Cap Cana con vigas de madera y vista al mar" width="1409" height="840" loading="lazy">
-<h3>Zoëtry Cap Cana</h3>
-<p class="rol">Remodelación, habitación modelo y procura · Cap Cana</p>
-<p>Participamos en la remodelación del hotel con apoyo técnico y de diseño para la habitación modelo. Coordinamos materiales y acabados, revisamos soluciones y gestionamos suministros.</p>
-<dl><dt>Alcance</dt><dd>Diseño, materiales, acabados, suministros y coordinación.</dd><dt>Valor</dt><dd>Diseño, procura y ejecución coordinados para mantener la intención del proyecto.</dd></dl>
-</article>
-<article id="palmira">
+<article id="palmira" data-tipo="residencial">
 <img src="img/palmira.jpg" alt="Piscina y terrazas de Palmira Golf Residences" width="1409" height="840" loading="lazy">
 <h3>Palmira Golf Residences</h3>
-<p class="rol">Representación del propietario · Punta Cana</p>
-<p>Integramos supervisión técnica, validación físico-financiera, coordinación de incidencias y control de proyecto para apoyar las decisiones del propietario.</p>
-<dl><dt>Alcance</dt><dd>Representación del propietario, supervisión técnica y control de proyecto.</dd><dt>Valor</dt><dd>Control independiente sobre la ejecución y las decisiones.</dd></dl>
+<p>Representación del propietario</p><p class="lugar">Punta Cana</p>
+<details><summary>Alcance</summary><p>Representación del propietario, supervisión técnica y control de proyecto.</p></details>
 </article>
-<article id="flats">
-<img src="img/flats.jpg" alt="Residential Flats entre jardines y palmeras" width="1409" height="840" loading="lazy">
-<h3>Residential Flats, Four Seasons Tropicalia</h3>
-<p class="rol">Coordinación técnica · Miches</p>
-<p>Coordinación técnica y gestión de interfaces entre diseño y construcción.</p>
-</article>
-<article id="lopesan">
-<img src="img/lopesan.jpg" alt="Lobby de Lopesan Caoba Lagoon con estructura de madera y luminarias suspendidas" width="1409" height="840" loading="lazy">
-<h3>Lopesan Caoba Lagoon</h3>
-<p class="rol">Gestión y control de proyectos · Punta Cana</p>
-<p>Gestión de proyectos, gestión técnica y administrativa, y control de proyectos.</p>
-</article>
-<article id="zemi">
-<img src="img/zemi.jpg" alt="Habitación modelo de Zemi Miches con mural en relieve" width="1409" height="840" loading="lazy">
-<h3>Zemi Miches</h3>
-<p class="rol">Habitación modelo · Miches</p>
-<p>Participamos en el diseño y desarrollo de una habitación modelo concebida para reflejar la esencia del resort: elegancia tropical, confort y conexión con el entorno natural.</p>
-<dl><dt>Alcance</dt><dd>Distribución, materialidad, iluminación e interiorismo.</dd><dt>Valor</dt><dd>Una experiencia contemporánea, acogedora y alineada con los estándares del resort.</dd></dl>
-</article>
-<article id="sandals">
+<article id="sandals" data-tipo="hotelero">
 <img src="img/sandals.jpg" alt="Vista aérea de Sandals Buccament Bay frente al mar" width="1409" height="840" loading="lazy">
 <h3>Sandals Buccament Bay</h3>
-<p class="rol">Terminaciones y procura · San Vicente</p>
-<p>Apoyamos la fase de terminaciones seleccionando, comprando y coordinando la logística de materiales y acabados, con supervisión en sitio.</p>
-<dl><dt>Alcance</dt><dd>Selección de materiales, comparativos, compras, logística, control de entregas y supervisión.</dd><dt>Valor</dt><dd>Calidad, eficiencia y consistencia en la ejecución de las terminaciones.</dd></dl>
+<p>Terminaciones y procura</p><p class="lugar">San Vicente</p>
+<details><summary>Alcance</summary><p>Selección de materiales, comparativos, compras, logística, control de entregas y supervisión.</p></details>
 </article>
-<article id="dreams">
-<img src="img/dreams.jpg" alt="Acceso principal de Dreams Macao" width="1409" height="840" loading="lazy">
-<h3>Dreams Macao y Secrets Macao</h3>
-<p class="rol">Apoyo técnico y diseño · Macao</p>
-<p>Aportamos criterios técnicos y de diseño para optimizar áreas estratégicas y fortalecer la relación entre arquitectura contemporánea, experiencia y entorno tropical.</p>
-<dl><dt>Alcance</dt><dd>Apoyo técnico, diseño, distribución, ambientación y coordinación.</dd><dt>Valor</dt><dd>Mayor coherencia espacial, funcional y estética en áreas estratégicas.</dd></dl>
+<article id="flats" data-tipo="residencial">
+<img src="img/flats.jpg" alt="Residential Flats entre jardines y palmeras" width="1409" height="840" loading="lazy">
+<h3>Residential Flats, Four Seasons Tropicalia</h3>
+<p>Coordinación técnica</p><p class="lugar">Miches</p>
 </article>
-<article id="levers">
+<article id="lopesan" data-tipo="hotelero">
+<img src="img/lopesan.jpg" alt="Lobby de Lopesan Caoba Lagoon con estructura de madera y luminarias suspendidas" width="1409" height="840" loading="lazy">
+<h3>Lopesan Caoba Lagoon</h3>
+<p>Gestión y control de proyectos</p><p class="lugar">Punta Cana</p>
+</article>
+<article id="zoetry" data-tipo="hotelero">
+<img src="img/zoetry.jpg" alt="Habitación de Zoëtry Cap Cana con vigas de madera y vista al mar" width="1409" height="840" loading="lazy">
+<h3>Zoëtry Cap Cana</h3>
+<p>Remodelación, habitación modelo y procura</p><p class="lugar">Cap Cana</p>
+<details><summary>Alcance</summary><p>Diseño, materiales, acabados, suministros y coordinación.</p></details>
+</article>
+<article id="levers" data-tipo="residencial">
 <img src="img/levers.jpg" alt="Residencia de lujo iluminada al anochecer, Levers Group" width="1409" height="840" loading="lazy">
 <h3>Levers Group</h3>
-<p class="rol">Representación de la propiedad · Proyectos de lujo</p>
-<p>Acompañamos la representación y gestión de propiedades exclusivas, aportando coordinación, seguimiento y atención al detalle durante el desarrollo.</p>
-<dl><dt>Alcance</dt><dd>Representación de la propiedad, coordinación, seguimiento y gestión.</dd><dt>Valor</dt><dd>Protección de la intención, la calidad y el nivel de ejecución esperados.</dd></dl>
+<p>Representación de la propiedad</p><p class="lugar">Proyectos de lujo</p>
+<details><summary>Alcance</summary><p>Representación de la propiedad, coordinación, seguimiento y gestión.</p></details>
 </article>
-<article id="ocean">
-<img src="img/ocean.jpg" alt="Faro y club de playa de Ocean El Faro al atardecer" width="1409" height="840" loading="lazy">
-<h3>Ocean El Faro Resort</h3>
-<p class="rol">Diseño, interiorismo y supervisión · Punta Cana</p>
-<p>Participamos en el desarrollo y supervisión de áreas clave del resort, integrando criterios de diseño, interiorismo y ajustes operativos.</p>
-<dl><dt>Alcance</dt><dd>Diseño, interiorismo, coordinación y supervisión.</dd><dt>Valor</dt><dd>Optimización de espacios y mayor coherencia estética durante la ejecución.</dd></dl>
+<article id="zemi" data-tipo="hotelero">
+<img src="img/zemi.jpg" alt="Habitación modelo de Zemi Miches con mural en relieve" width="1409" height="840" loading="lazy">
+<h3>Zemi Miches</h3>
+<p>Habitación modelo</p><p class="lugar">Miches</p>
+<details><summary>Alcance</summary><p>Distribución, materialidad, iluminación e interiorismo.</p></details>
 </article>
-<article id="royalton">
-<img src="img/royalton.jpg" alt="Habitación de Royalton Bávaro" width="1409" height="840" loading="lazy">
-<h3>Royalton Bávaro</h3>
-<p class="rol">Diseño y revisión técnica · Bávaro</p>
-<p>Apoyamos la optimización de áreas clave del resort mediante revisión de diseño, criterios técnicos y coordinación operativa.</p>
-<dl><dt>Alcance</dt><dd>Diseño, revisión técnica, coordinación y optimización espacial.</dd><dt>Valor</dt><dd>Soluciones funcionales alineadas con los estándares de la marca y la experiencia del huésped.</dd></dl>
+<article id="dreams" data-tipo="hotelero">
+<img src="img/dreams.jpg" alt="Acceso principal de Dreams Macao" width="1409" height="840" loading="lazy">
+<h3>Dreams Macao y Secrets Macao</h3>
+<p>Apoyo técnico y diseño</p><p class="lugar">Macao</p>
+<details><summary>Alcance</summary><p>Apoyo técnico, diseño, distribución, ambientación y coordinación.</p></details>
 </article>
-<article id="gesproin">
+<article id="gesproin" data-tipo="residencial">
 <img src="img/gesproin.jpg" alt="Edificio residencial con piscina, Gesproin Group" width="1409" height="840" loading="lazy">
 <h3>Gesproin Group</h3>
-<p class="rol">Gerencia de operaciones · Punta Cana</p>
-<p>Entre 2021 y 2023 lideramos la gerencia de operaciones de 14 proyectos en Punta Cana, integrando planificación, coordinación y supervisión.</p>
-<dl><dt>Alcance</dt><dd>Planificación, coordinación técnica, supervisión, cronogramas y optimización de recursos.</dd><dt>Valor</dt><dd>Gestión integral orientada a calidad, cumplimiento y eficiencia operacional.</dd></dl>
+<p>Gerencia de operaciones</p><p class="lugar">Punta Cana</p>
+<details><summary>Alcance</summary><p>Planificación, coordinación técnica, supervisión, cronogramas y optimización de recursos.</p></details>
 </article>
-</div><p class="nota">Algunas imágenes son renders de los proyectos.</p></section>
-<section class="b verde" id="servicios"><h2>Servicios</h2><p class="intro">Cuatro líneas que puedes contratar por separado o integrar según la etapa del proyecto.</p>
-<article><h3>Basic</h3><div><h4>Arquitectura y diseño conceptual</h4><p>Propuestas que conectan funcionalidad, estética y contexto, y responden a la visión del cliente y a la realidad del sitio.</p></div><ul><li>Estudios preliminares y anteproyectos</li><li>Diseño conceptual y esquemas arquitectónicos</li><li>Optimización de layouts y distribución</li><li>Materialidad, lenguaje formal y narrativa</li><li>Integración temprana con ingenierías</li></ul></article>
-<article><h3>Xpert</h3><div><h4>Consultoría de diseño y desarrollo</h4><p>Interiorismo, desarrollo inmobiliario y procura con acompañamiento completo: creatividad, análisis y ejecución precisa.</p></div><ul><li>Diseño de interiores y narrativa visual</li><li>Optimización espacial y selección de materiales</li><li>Factibilidad y definición de producto</li><li>Estándares de marca y lineamientos estratégicos</li><li>Compras, comparativos y logística de entregas</li></ul></article>
-<article><h3>Pro</h3><div><h4>Gestión de proyectos de construcción</h4><p>Supervisión y coordinación en todas las etapas, con metodología, control operativo y comunicación clara entre las partes.</p></div><ul><li>Planificación general y cronogramas</li><li>Coordinación de contratistas y equipos técnicos</li><li>Supervisión en obra y especificaciones</li><li>Costos, cubicaciones y certificaciones</li><li>Control documental y reportes ejecutivos</li><li>Riesgos y acciones correctivas</li></ul></article>
-<article><h3>HR Tech</h3><div><h4>Reclutamiento de personal técnico</h4><p>Profesionales técnicos calificados para el éxito operativo y constructivo de cada proyecto.</p></div><ul><li>Identificación y filtrado de perfiles</li><li>Evaluación por competencias y experiencia en obra</li><li>Verificación de historial y referencias</li><li>Preselección alineada al proyecto</li><li>Coordinación de entrevistas</li></ul></article>
-</section>
-<section class="firma" id="firma"><img src="img/vasija.jpg" alt="Vasija de barro y hojas tropicales sobre un muro de estuco" width="732" height="1212" loading="lazy">
-<div class="b"><h2>No vemos las cosas como son, vemos lo que pudieran llegar a ser.</h2>
-<p>Creemos que cada proyecto arquitectónico es una oportunidad para transformar vidas y comunidades a través de la innovación y el diseño sostenible.</p>
-<dl><dt>Misión</dt><dd>Proveer soluciones integrales y personalizadas en arquitectura y diseño, con enfoque en calidad, innovación y sostenibilidad.</dd>
-<dt>Visión</dt><dd>Ser líderes en diseño arquitectónico y gestión de proyectos, destacándonos por innovación, sostenibilidad y compromiso social.</dd></dl></div></section>
-<section class="b contacto" id="contacto"><div><h2>Hacemos que tus proyectos sucedan</h2>
-<p>Cuéntanos dónde está tu desarrollo, en qué etapa se encuentra y qué necesitas resolver.</p>
+<article id="ocean" data-tipo="hotelero">
+<img src="img/ocean.jpg" alt="Faro y club de playa de Ocean El Faro al atardecer" width="1409" height="840" loading="lazy">
+<h3>Ocean El Faro Resort</h3>
+<p>Diseño, interiorismo y supervisión</p><p class="lugar">Punta Cana</p>
+<details><summary>Alcance</summary><p>Diseño, interiorismo, coordinación y supervisión.</p></details>
+</article>
+<article id="royalton" data-tipo="hotelero">
+<img src="img/royalton.jpg" alt="Habitación de Royalton Bávaro" width="1409" height="840" loading="lazy">
+<h3>Royalton Bávaro</h3>
+<p>Diseño y revisión técnica</p><p class="lugar">Bávaro</p>
+<details><summary>Alcance</summary><p>Diseño, revisión técnica, coordinación y optimización espacial.</p></details>
+</article>
+</div><p class="mas"><button class="btn" id="mas" type="button" hidden>Ver los 12 proyectos</button></p><p class="nota">Algunas imágenes son renders de los proyectos.</p></section>
+<section class="firma" id="firma"><img src="img/levers.jpg" alt="Residencia iluminada al anochecer, proyecto de Levers Group" width="1409" height="840" loading="lazy">
+<div class="b"><h2>Vemos lo que un proyecto puede llegar a ser.</h2>
+<p>Damos soluciones integrales y personalizadas en arquitectura y diseño, con enfoque en calidad, innovación y sostenibilidad.</p>
+<p><a class="btn arena" href="#contacto">Conversemos</a></p></div></section>
+<section class="b contacto" id="contacto"><div><h2>Hablemos de tu proyecto</h2>
+<p>Cuéntanos dónde está, en qué etapa se encuentra y qué necesitas resolver.</p>
 <p class="datos"><a href="mailto:ventas@maeca.do">ventas@maeca.do</a><a href="tel:+18096100090">+1 (809) 610-0090</a><a href="https://wa.me/18096100090">Escribir por WhatsApp</a></p></div>
 <form name="contacto" method="POST" data-netlify="true" netlify-honeypot="web" id="form">
 <input type="hidden" name="form-name" value="contacto"><input type="hidden" name="subject" value="Nueva consulta desde la web de MAECA">
