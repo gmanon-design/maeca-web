@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Acceso | MAECA</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" href="/img/icono.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/estilos.css">
+<style>
+body{min-height:100vh;display:flex;flex-direction:column}main{flex:1}
+.volver{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:15px}
+.acceso h1{font-size:clamp(32px,3.4vw,44px)}.acceso h1+p{margin-top:10px;font-size:18px;color:var(--gris)}
+.puertas{display:grid;grid-template-columns:1.5fr 1fr;gap:16px;margin-top:30px}
+.puerta{display:flex;flex-direction:column;align-items:flex-start;padding:32px;border-radius:12px;background:#fff;border:1px solid var(--linea)}
+.puerta h2{font-size:28px}.puerta p{margin-top:10px;max-width:44ch;color:var(--gris)}.puerta .quien{font-weight:700;color:var(--accion)}
+.puerta .btn{margin-top:auto}.puerta p:last-of-type{margin-bottom:28px}
+.puerta.osc{background:var(--tinta);border-color:var(--tinta);color:#fff}.osc p{color:var(--claro)}.osc .quien{color:var(--menta)}
+.osc .btn{background:var(--menta);border-color:var(--menta);color:var(--accion)}.osc .btn:hover{background:#fff;border-color:#fff}.osc .btn:focus-visible{outline-color:#fff}
+@media(max-width:800px){.puertas{grid-template-columns:1fr}.puerta{padding:24px}.puerta .btn{width:100%}}
+</style></head><body>
+<header class="b"><a href="/"><img src="/img/logo-oscuro.png" alt="MAECA, inicio" width="642" height="113"></a><a class="volver" href="/">Volver a la web</a></header>
+<main class="b acceso"><section style="padding-block:clamp(36px,5vw,64px)"><h1>Acceso</h1><p>Elige dónde quieres entrar.</p>
+<div class="puertas">
+<div class="puerta osc"><h2>MAECA Proyectos</h2><p class="quien">Para clientes y equipo de proyecto</p><p>Consulta tus proyectos y responde lo que está pendiente de ti.</p><a class="btn" href="https://maeca-app-produccion.web.app/">Entrar a Proyectos</a></div>
+<div class="puerta"><h2>MAECA ONE</h2><p class="quien">Uso interno de MAECA</p><p>Contratos, cobros, gastos y personal.</p><a class="btn" href="https://maeca-one-pilot.onrender.com/">Entrar a MAECA ONE</a></div>
+</div></section></main>
+<footer class="b"><img src="/img/logo-claro.png" alt="MAECA" width="642" height="113">
+<p>Grupo Mañón Echavarría &amp; Asociados, S.R.L.<br>Punta Cana, República Dominicana</p>
+<p><a href="/privacidad">Política de privacidad</a></p></footer>
+</body></html>
