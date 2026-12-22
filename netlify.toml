@@ -7,3 +7,10 @@
   for = "/img/*"
   [headers.values]
     Cache-Control = "public, max-age=86400"
+
+# Acceso de clientes y equipo a MAECA Proyectos. Al pasar a produccion, cambiar solo "to".
+[[redirects]]
+  from = "/acceso"
+  to = "https://maeca-app-pruebas.web.app/"
+  status = 302
+  force = true
