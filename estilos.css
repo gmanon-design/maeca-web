@@ -102,4 +102,19 @@ nav .idioma{font-weight:700;color:var(--accion);padding-inline:12px}
 .et{position:absolute;left:14px;bottom:14px;padding:4px 11px;border-radius:6px;background:#fff;font-size:13px;font-weight:700;pointer-events:none}.et.der{left:auto;right:14px}
 @media(max-width:1000px){.serv,.etapas{grid-template-columns:1fr 1fr}}
 @media(max-width:620px){.serv,.etapas{grid-template-columns:minmax(0,1fr)}.etapas{gap:8px}}
+/* Ajuste según las referencias (WATG, TLDI, Aventra, G&T, HKS): foto a todo el ancho, cifras en franja, fotos medianas */
+.grid img{aspect-ratio:16/10}
+.lugar{font-size:14px;font-weight:600}.grid .lugar{font-size:13.5px;margin-top:14px}.grid h3{margin-block:3px 4px}
+.dup{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,560px);gap:28px 64px;align-items:center}
+.dup h2{font-size:clamp(26px,2.5vw,34px);margin-top:8px}.dup .intro{margin:14px 0 0;max-width:42ch}
+@media(min-width:901px){
+.hero{grid-template-columns:minmax(0,1fr);min-height:min(660px,calc(100vh - 72px))}
+.hero>img{grid-area:1/1;object-position:50% 46%}
+.hero::after{content:"";grid-area:1/1;position:absolute;inset:0;background:linear-gradient(90deg,#152825f2 0,#152825d9 30%,#15282580 52%,#15282500 74%)}
+.hero .b{z-index:1}.hero .b>*{max-width:600px}.pie{z-index:1}
+section.cifras{background:#fff;border-bottom:1px solid var(--linea);padding-block:24px}
+.cifras dl{gap:0}.cifras div{border:0;border-left:1px solid var(--linea);border-radius:0;padding:2px 24px}.cifras div:first-child{border-left:0;padding-left:0}
+.firma img{min-height:360px}.firma .b{padding-block:44px}}
+@media(max-width:900px){.dup{grid-template-columns:minmax(0,1fr)}.comparar{max-width:560px}}
+@media(min-width:901px) and (max-width:1000px){.cifras dl{grid-template-columns:repeat(4,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
