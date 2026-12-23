@@ -1,3 +1,7 @@
+const T = document.documentElement.lang === "en"
+  ? { previa: "Preview: the form works once the site is published. Nothing was sent.", envio: "Sending...", ok: "Thank you. We received your inquiry.", mal: "It could not be sent. Write to ventas@maeca.do.", menu: "Menu", cerrar: "Close" }
+  : { previa: "Vista previa: el formulario se activa al publicar el sitio. No se envió nada.", envio: "Enviando...", ok: "Gracias. Recibimos tu consulta.", mal: "No se pudo enviar. Escríbenos a ventas@maeca.do.", menu: "Menú", cerrar: "Cerrar" };
+
 // Envía el formulario de contacto a Netlify Forms sin salir de la página.
 {
   const form = document.getElementById("form");
@@ -6,10 +10,10 @@
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
     if (!publicado) {
-      estado.textContent = "Vista previa: el formulario se activa al publicar el sitio. No se envió nada.";
+      estado.textContent = T.previa;
       return;
     }
-    estado.textContent = "Enviando...";
+    estado.textContent = T.envio;
     try {
       const r = await fetch("/", {
         method: "POST",
@@ -18,9 +22,9 @@
       });
       if (!r.ok) throw new Error(r.status);
       form.reset();
-      estado.textContent = "Gracias. Recibimos tu consulta.";
+      estado.textContent = T.ok;
     } catch {
-      estado.textContent = "No se pudo enviar. Escríbenos a ventas@maeca.do.";
+      estado.textContent = T.mal;
     }
   });
 }
@@ -33,7 +37,7 @@
   const abrir = (si) => {
     nav.classList.toggle("abierto", si);
     boton.setAttribute("aria-expanded", si);
-    boton.textContent = si ? "Cerrar" : "Menú";
+    boton.textContent = si ? T.cerrar : T.menu;
   };
   boton.addEventListener("click", () => abrir(!nav.classList.contains("abierto")));
   nav.addEventListener("click", () => abrir(false));
@@ -61,3 +65,11 @@
   });
   pintar("todos");
 }
+
+// Etapa elegida: la deja marcada en el formulario.
+document.querySelectorAll("[data-etapa]").forEach((a) =>
+  a.addEventListener("click", () => { document.getElementById("etapa").value = a.dataset.etapa; }));
+
+// Comparador de antes y después.
+document.querySelectorAll(".comparar input").forEach((i) =>
+  i.addEventListener("input", () => i.parentElement.style.setProperty("--p", i.value + "%")));

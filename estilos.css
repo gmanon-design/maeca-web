@@ -41,7 +41,6 @@ section.cifras{padding-block:28px 0}
 dd{margin:0;font-size:34px;font-weight:800;line-height:1.15;color:var(--accion)}dt{font-size:14px;line-height:1.4;margin-top:4px;color:var(--gris)}
 .serv{display:grid;grid-template-columns:1fr 1fr;margin-top:24px;background:#fff;border:1px solid var(--linea);border-radius:12px;overflow:hidden}
 .serv article{padding:24px 26px;border-top:1px solid var(--linea);margin-top:-1px}
-.serv article:nth-child(odd){border-right:1px solid var(--linea)}
 .serv h3{font-size:20px;margin-bottom:6px;letter-spacing:-.2px}.serv p{color:var(--gris)}
 .serv .linea{display:inline-block;margin-top:14px;padding:3px 10px;border-radius:6px;background:var(--menta);color:var(--accion);font-size:13px;font-weight:700}
 section.suave{padding-top:0}
@@ -81,6 +80,26 @@ nav.abierto a{font-size:17px;padding:0 12px;min-height:48px}nav.abierto .cta,nav
 .hero{min-height:0}.hero>img{grid-area:1/1;position:static;height:min(300px,46vh);object-position:70% 45%}
 .hero .b{grid-area:2/1;padding-block:32px 40px;padding-right:20px}.pie{top:12px;bottom:auto;right:12px}
 .firma img{min-height:0;height:240px}.firma .b{padding:36px 20px 44px}}
-@media(max-width:620px){.serv,.grid,form{grid-template-columns:minmax(0,1fr)}.serv article:nth-child(odd){border-right:0}.serv article,form{padding:20px}
+@media(max-width:620px){.serv,.grid,form{grid-template-columns:minmax(0,1fr)}.serv article,form{padding:20px}
 .cifras div{padding:14px}dd{font-size:30px}.hero .btn{flex:1 1 100%}}
+/* Mejoras tomadas de grupomaecard.com: capacidades, etapas, antes y después, inglés */
+.salto{position:absolute;left:-9999px}.salto:focus{left:12px;top:12px;z-index:9;background:#fff;padding:12px 16px;border-radius:8px;font-weight:700}
+nav .idioma{font-weight:700;color:var(--accion);padding-inline:12px}
+.serv{grid-template-columns:repeat(3,1fr)}.serv article{border-right:1px solid var(--linea);margin-right:-1px}
+.h3{font-size:22px;margin-top:40px}
+.etapas{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:16px}
+.etapas a{display:block;background:#fff;border:1px solid var(--linea);border-radius:10px;padding:16px 18px;text-decoration:none}
+.etapas a:hover{background:var(--menta);border-color:var(--menta)}
+.etapas strong{display:block;font-weight:800;color:var(--accion)}.etapas span{display:block;margin-top:4px;font-size:15px;color:var(--gris)}.etapas a:hover span{color:var(--tinta)}
+.nota{max-width:80ch}.intro{margin:10px 0 22px;color:var(--gris)}
+.comparar{position:relative;border-radius:12px;overflow:hidden;background:var(--tinta)}
+.comparar img{width:100%;aspect-ratio:1096/646;object-fit:cover}
+.comparar .antes{position:absolute;inset:0;height:100%;clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.raya{position:absolute;inset:0 auto 0 var(--p);width:3px;margin-left:-1.5px;background:#fff;pointer-events:none}
+.raya::after{content:"\2194";position:absolute;top:50%;left:50%;width:48px;height:48px;margin:-24px 0 0 -24px;display:grid;place-items:center;border-radius:50%;background:#fff;color:var(--accion);font-size:22px;font-weight:700}
+.comparar input{position:absolute;inset:0;width:100%;height:100%;min-height:0;margin:0;padding:0;border:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.comparar:focus-within{outline:3px solid var(--accion);outline-offset:3px}
+.et{position:absolute;left:14px;bottom:14px;padding:4px 11px;border-radius:6px;background:#fff;font-size:13px;font-weight:700;pointer-events:none}.et.der{left:auto;right:14px}
+@media(max-width:1000px){.serv,.etapas{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.serv,.etapas{grid-template-columns:minmax(0,1fr)}.etapas{gap:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
